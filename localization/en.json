@@ -1,0 +1,86 @@
+{
+  "wizard": {
+    "title": "Social Support Request",
+    "subtitle": "Help us understand your needs",
+    "step1": "Your Information",
+    "step2": "Support Details",
+    "step3": "Your Message",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Submit Request",
+    "progress": "Step {{current}} of {{total}}"
+  },
+  "step1": {
+    "title": "Tell us about yourself",
+    "description": "We need some basic information to better understand your situation",
+    "firstName": "First Name",
+    "firstName_placeholder": "Enter your first name",
+    "firstName_error": "First name is required",
+    "lastName": "Last Name",
+    "lastName_placeholder": "Enter your last name",
+    "lastName_error": "Last name is required",
+    "email": "Email Address",
+    "email_placeholder": "your.email@example.com",
+    "email_error": "Please enter a valid email address",
+    "phone": "Phone Number (optional)",
+    "phone_placeholder": "+1 (555) 000-0000",
+    "phone_error": "Please enter a valid phone number"
+  },
+  "step2": {
+    "title": "What kind of support do you need?",
+    "description": "Tell us more about your situation",
+    "category": "Support Category",
+    "category_placeholder": "Select a category",
+    "category_error": "Please select a category",
+    "categories": {
+      "mental_health": "Mental Health Support",
+      "crisis": "Crisis Support",
+      "counseling": "Counseling",
+      "grief": "Grief Support",
+      "relationship": "Relationship Issues",
+      "other": "Other"
+    },
+    "description_field": "Brief Description",
+    "description_placeholder": "Describe your situation in a few sentences...",
+    "description_error": "Description is required (minimum 10 characters)",
+    "urgency": "How urgent is this?",
+    "urgency_error": "Please select urgency level",
+    "urgencies": {
+      "low": "Not urgent",
+      "medium": "Moderate",
+      "high": "Urgent"
+    }
+  },
+  "step3": {
+    "title": "Tell us more details",
+    "description": "Share any additional information that would help us support you better",
+    "message": "Your Message",
+    "message_placeholder": "Share your thoughts and concerns...",
+    "message_error": "Message is required (minimum 20 characters)",
+    "aiButton": "✨ Help Me Write",
+    "aiLoading": "Generating suggestions...",
+    "aiError": "Could not generate suggestions. Please try again.",
+    "characterCount": "{{count}} characters",
+    "maxCharacters": "Maximum 2000 characters"
+  },
+  "common": {
+    "error": "Error",
+    "success": "Success",
+    "loading": "Loading...",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "required": "Required field",
+    "optional": "Optional"
+  },
+  "errors": {
+    "validation_failed": "Please correct the errors above",
+    "submission_failed": "Failed to submit request. Please try again.",
+    "network_error": "Network error. Please check your connection.",
+    "auto_save_failed": "Could not save progress locally"
+  },
+  "success": {
+    "auto_saved": "Progress saved",
+    "submission_success": "Request submitted successfully!",
+    "submission_message": "Thank you for reaching out. We will contact you soon."
+  }
+}

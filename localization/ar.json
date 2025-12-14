@@ -1,0 +1,86 @@
+{
+  "wizard": {
+    "title": "طلب الدعم الاجتماعي",
+    "subtitle": "ساعدنا على فهم احتياجاتك",
+    "step1": "معلوماتك",
+    "step2": "تفاصيل الدعم",
+    "step3": "رسالتك",
+    "next": "التالي",
+    "back": "السابق",
+    "submit": "إرسال الطلب",
+    "progress": "الخطوة {{current}} من {{total}}"
+  },
+  "step1": {
+    "title": "أخبرنا عن نفسك",
+    "description": "نحتاج إلى بعض المعلومات الأساسية لفهم وضعك بشكل أفضل",
+    "firstName": "الاسم الأول",
+    "firstName_placeholder": "أدخل اسمك الأول",
+    "firstName_error": "الاسم الأول مطلوب",
+    "lastName": "الاسم الأخير",
+    "lastName_placeholder": "أدخل اسمك الأخير",
+    "lastName_error": "الاسم الأخير مطلوب",
+    "email": "عنوان البريد الإلكتروني",
+    "email_placeholder": "your.email@example.com",
+    "email_error": "يرجى إدخال عنوان بريد إلكتروني صحيح",
+    "phone": "رقم الهاتف (اختياري)",
+    "phone_placeholder": "+966 50 000 0000",
+    "phone_error": "يرجى إدخال رقم هاتف صحيح"
+  },
+  "step2": {
+    "title": "ما نوع الدعم الذي تحتاجه؟",
+    "description": "أخبرنا المزيد عن وضعك",
+    "category": "فئة الدعم",
+    "category_placeholder": "اختر فئة",
+    "category_error": "يرجى اختيار فئة",
+    "categories": {
+      "mental_health": "الدعم النفسي",
+      "crisis": "دعم الأزمات",
+      "counseling": "الاستشارة",
+      "grief": "دعم الحزن",
+      "relationship": "مشاكل العلاقات",
+      "other": "أخرى"
+    },
+    "description_field": "وصف موجز",
+    "description_placeholder": "صف وضعك في بضع جمل...",
+    "description_error": "الوصف مطلوب (حد أدنى 10 أحرف)",
+    "urgency": "ما مدى الاستعجالية؟",
+    "urgency_error": "يرجى تحديد مستوى الاستعجالية",
+    "urgencies": {
+      "low": "غير عاجل",
+      "medium": "معتدل",
+      "high": "عاجل"
+    }
+  },
+  "step3": {
+    "title": "أخبرنا بالمزيد من التفاصيل",
+    "description": "شارك أي معلومات إضافية قد تساعدنا في دعمك بشكل أفضل",
+    "message": "رسالتك",
+    "message_placeholder": "شارك أفكارك ومخاوفك...",
+    "message_error": "الرسالة مطلوبة (حد أدنى 20 حرف)",
+    "aiButton": "✨ ساعدني في الكتابة",
+    "aiLoading": "جاري توليد الاقتراحات...",
+    "aiError": "تعذر توليد الاقتراحات. يرجى المحاولة مجددا.",
+    "characterCount": "{{count}} أحرف",
+    "maxCharacters": "الحد الأقصى 2000 حرف"
+  },
+  "common": {
+    "error": "خطأ",
+    "success": "نجاح",
+    "loading": "جاري التحميل...",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "required": "حقل مطلوب",
+    "optional": "اختياري"
+  },
+  "errors": {
+    "validation_failed": "يرجى تصحيح الأخطاء أعلاه",
+    "submission_failed": "فشل في إرسال الطلب. يرجى المحاولة مجددا.",
+    "network_error": "خطأ في الشبكة. يرجى التحقق من اتصالك.",
+    "auto_save_failed": "تعذر حفظ التقدم محليا"
+  },
+  "success": {
+    "auto_saved": "تم حفظ التقدم",
+    "submission_success": "تم إرسال الطلب بنجاح!",
+    "submission_message": "شكرا لتواصلك معنا. سنتصل بك قريبا."
+  }
+}
